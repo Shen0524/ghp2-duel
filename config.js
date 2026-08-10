@@ -10,5 +10,6 @@ window.APP_CONFIG = {
   trueLabel: "說法正確",
   falseLabel: "這是錯的",
   footer: "GHP 單元二：人員與衛生作業　·　適合食品業教育訓練、稽核前複習。<br>掃 QR Code 即可雙人對戰，無需安裝任何 App。",
+  masterLabel: "GHP 達人",                      // 勝利畫面顯示「GHP 達人就是你！」
   adminPass: "reset2026"
 };
